@@ -1,0 +1,357 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Babyy 💗</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffd6e5, #ead8ff);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 40px 0;
+}
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+        }
+
+        h1 {
+            color: #8b3a62;
+            font-family: Georgia, serif;
+            font-size: 35px;
+        }
+
+        .subtitle {
+            color: #765568;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+        /* ENVELOPE */
+
+        .envelope {
+            width: 300px;
+            height: 200px;
+            background: #e895aa;
+            margin: 0 auto 35px;
+            position: relative;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 15px 30px rgba(100, 50, 80, 0.2);
+        }
+
+        /* Letter */
+
+        .letter {
+            position: absolute;
+            background: #fffdf7;
+            width: 270px;
+            height: 180px;
+            left: 15px;
+            top: 10px;
+            padding: 20px;
+            overflow-y: auto;
+            text-align: left;
+            transition: 1s;
+            z-index: 2;
+            border-radius: 5px;
+        }
+
+        .letter p {
+            color: #594650;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .letter .hello {
+            font-size: 22px;
+            font-weight: bold;
+            color: #8b3a62;
+        }
+
+        /* Envelope flap */
+
+        .flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 0;
+            border-left: 150px solid transparent;
+            border-right: 150px solid transparent;
+            border-top: 105px solid #f2a5b8;
+            z-index: 5;
+            transition: 1s;
+            transform-origin: top;
+        }
+
+        /* Heart */
+
+        .seal {
+            position: absolute;
+            top: 70px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 45px;
+            color: #c73868;
+            z-index: 6;
+            transition: 0.5s;
+        }
+
+        /* Open animation */
+
+        .envelope.open .flap {
+            transform: rotateX(180deg);
+        }
+
+        .envelope.open .letter {
+            transform: translateY(-120px);
+            height: 500px;
+            z-index: 7;
+        }
+
+        .envelope.open .seal {
+            opacity: 0;
+        }
+
+        /* Buttons */
+
+        button {
+            background: #c94c72;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        #closeButton {
+            display: none;
+            background: white;
+            color: #c94c72;
+            border: 1px solid #c94c72;
+        }
+
+        #message {
+            color: #876579;
+            font-size: 13px;
+        }
+
+        /* Floating hearts */
+
+        .floating {
+            position: fixed;
+            bottom: -30px;
+            font-size: 25px;
+            animation: float 7s linear infinite;
+            opacity: 0.6;
+        }
+
+        .one {
+            left: 10%;
+        }
+
+        .two {
+            left: 30%;
+            animation-delay: 2s;
+        }
+
+        .three {
+            left: 70%;
+            animation-delay: 4s;
+        }
+
+        .four {
+            left: 90%;
+            animation-delay: 1s;
+        }
+
+        @keyframes float {
+
+            0% {
+                transform: translateY(0);
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 0.7;
+            }
+
+            100% {
+                transform: translateY(-110vh);
+                opacity: 0;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <!-- Floating hearts -->
+
+    <div class="floating one">💗</div>
+    <div class="floating two">💕</div>
+    <div class="floating three">💗</div>
+    <div class="floating four">💕</div>
+
+
+    <div class="container">
+
+        <h1>💌 You Have a Special Letter</h1>
+
+        <p class="subtitle">
+            A little something from me to you...
+        </p>
+
+
+        <!-- Envelope -->
+
+        <div class="envelope" id="envelope">
+
+            <div class="letter">
+
+                <p class="hello">
+                    Heyy babyy it's me Aish... 💗
+                </p>
+
+                <p>
+                    I just wanted to write a little letter for you because ofcourse you are very very special to me. 🥹💌
+                </p>
+
+                <p>
+                    I love how you care about me and how you don't lose your calm even when I do something wrong or anything. You always make me feel understood and I don't think you know how much that means to me.
+                </p>
+
+                <p>
+                    Sometimes when I'm having a really bad day I don't even tell you about it. But after talking to you somehow it doesn't feel like a bad day anymore. I really love that about you. ❤️
+                </p>
+
+                <p>
+                    I also love how you call me with all those different nicknames ydk I literally blush so much when you do that 😭💗
+                </p>
+
+                <p>
+                    I really really want us to stay like this forever and ever. I honestly can't afford to lose you. You have become such a special part of my life and I just want to keep making more memories with you.
+                </p>
+
+                <p>
+                    And mainly that kiss... OHMYGAAWWDD 😭😭💗
+                    It was really really awesome. My first kiss ahhhhhhh 😭💕 I don't think I'll ever forget it.
+                </p>
+
+                <p>
+                    I miss youhh babyy soo muchhh. Sometimes I just wish I could see you every single day. I just want to meet you and spend time with you. I miss you so muchh.
+                </p>
+
+                <p>
+                    Until then just know that I miss you more than I can explain...
+                </p>
+
+                <p>
+                    And yeah...
+                </p>
+
+                <p>
+                    I LOVE YOUHH BABE. 💗🫶🏻
+                </p>
+
+                <p>
+                    Forever yours,<br>
+                    Aish 💌
+                </p>
+
+            </div>
+
+
+            <div class="flap"></div>
+
+            <div class="seal">
+                ♥
+            </div>
+
+        </div>
+
+
+        <button id="openButton">
+            Open Your Letter 💌
+        </button>
+
+        <button id="closeButton">
+            Close Letter
+        </button>
+
+        <p id="message">
+            Click the envelope to open it ✨
+        </p>
+
+    </div>
+
+
+    <script>
+
+        var envelope = document.getElementById("envelope");
+
+        var openButton = document.getElementById("openButton");
+
+        var closeButton = document.getElementById("closeButton");
+
+        var message = document.getElementById("message");
+
+
+        openButton.onclick = function() {
+
+            envelope.classList.add("open");
+
+            openButton.style.display = "none";
+
+            closeButton.style.display = "inline-block";
+
+            message.innerHTML = "A little message just for you 💗";
+
+        };
+
+
+        closeButton.onclick = function() {
+
+            envelope.classList.remove("open");
+
+            closeButton.style.display = "none";
+
+            openButton.style.display = "inline-block";
+
+            message.innerHTML = "Click the envelope to open it ✨";
+
+        };
+
+    </script>
+
+
+</body>
+</html>
+```
